@@ -22,6 +22,14 @@ The Random Forest finds 48 of the 60 bad risks, but it also flags 55 of the 140 
 ![Confusion matrix](results/confusion_matrix.png)
 ![Feature importance](results/feature_importance.png)
 
+## Watch it learn
+
+![Random Forest training](results/training.gif)
+
+Each dot is a test applicant. With one tree the scores are close to guesswork (ROC-AUC 0.570). As trees are added, their votes average out and the two groups separate, reaching 0.813. After about 75 trees, more trees barely help.
+
+[MP4 version](results/training.mp4). Made by `visualize_training.py` from the saved model.
+
 ## How it works
 
 1. **Feature engineering**: monthly payment, loan amount relative to age, a long-loan flag and a weak-checking-account flag.
