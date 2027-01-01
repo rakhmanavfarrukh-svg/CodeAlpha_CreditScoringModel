@@ -1,0 +1,4 @@
+model,cv_roc_auc,threshold,accuracy,precision,recall,f1,roc_auc,cost,f1_at_0.5,best_params
+Logistic Regression,0.771,0.32,0.515,0.371,0.883,0.522,0.812,125,0.639,{'clf__C': 0.03}
+Decision Tree,0.718,0.16,0.515,0.377,0.95,0.54,0.758,109,0.605,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 30}"
+Random Forest,0.793,0.36,0.665,0.466,0.8,0.589,0.813,115,0.672,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}"

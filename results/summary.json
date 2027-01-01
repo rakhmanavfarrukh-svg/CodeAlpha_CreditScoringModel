@@ -1,0 +1,7 @@
+{
+  "best_model": "Random Forest",
+  "test_cost_baselines": {
+    "approve everyone": 300,
+    "reject everyone": 140
+  }
+}
